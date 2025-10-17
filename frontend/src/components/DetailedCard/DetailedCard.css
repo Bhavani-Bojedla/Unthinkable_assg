@@ -1,0 +1,109 @@
+.goal-card {
+  background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+  color: #fff;
+  border-radius: 20px;
+  padding: 25px 30px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInCard 0.4s ease-in-out;
+}
+
+.goal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.goal-header {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.goal-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.goal-time {
+  color: #cfcfcf;
+  font-size: 15px;
+}
+
+/* Task section */
+.task-section {
+  margin-top: 15px;
+}
+
+/* Heading */
+.task-heading {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #8be9fd;
+  text-align: left;
+}
+
+/* Task list area - make it scrollable if too long */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 220px; /* limit height */
+  overflow-y: auto;
+  padding-right: 5px;
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for dark theme */
+.task-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.task-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+.task-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* Individual task item */
+.task-item {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #eaeaea;
+  text-align: left; /* ✅ fixed alignment */
+  line-height: 1.5;
+  transition: background 0.3s ease;
+  word-wrap: break-word;
+}
+
+.task-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+.no-tasks {
+  color: #aaa;
+  font-style: italic;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Subtle entry animation */
+@keyframes fadeInCard {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

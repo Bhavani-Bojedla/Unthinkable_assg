@@ -1,0 +1,86 @@
+.hist-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+  color: #fff;
+  border-radius: 18px;
+  padding: 18px 22px;              /* reduced padding */
+  margin: 14px auto;               /* tighter spacing between cards */
+  width: 85%;                      /* slightly smaller width */
+  max-width: 360px;                /* reduced max width */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInCard 0.4s ease-in-out;
+}
+
+.hist-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+.hist-content {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.custom-para {
+  margin: 5px 0;
+  font-size: 14px;                 /* slightly smaller text */
+  color: #eaeaea;
+  letter-spacing: 0.2px;
+}
+
+/* Button group layout */
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Common button styling */
+.blue-button,
+.green-button {
+  flex: 1;
+  padding: 8px 12px;               /* smaller button height */
+  font-size: 13px;                 /* balanced smaller font */
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+/* Blue Button */
+.blue-button {
+  background: linear-gradient(135deg, #007bff, #00a2ff);
+  color: white;
+}
+
+.blue-button:hover {
+  background: linear-gradient(135deg, #00a2ff, #00d0ff);
+  transform: scale(1.04);
+}
+
+.green-button {
+  background: linear-gradient(135deg, #dc3545, #ff6b6b); /* red tones */
+  color: white;
+}
+
+.green-button:hover {
+  background: linear-gradient(135deg, #ff6b6b, #ff8f8f); /* lighter red on hover */
+  transform: scale(1.04);
+}
+
+
+/* Subtle entry animation */
+@keyframes fadeInCard {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
